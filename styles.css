@@ -1,0 +1,87 @@
+.header {
+    color: red;
+    text-align: center;
+}
+
+.navLink {
+    color: purple;
+    text-decoration: underline;
+    font-style: italic;
+}
+
+.indexh2 {
+    color: rgb(68, 2, 13);
+    font-weight: bold;
+}
+
+.padding {
+    text-align: center;
+}
+
+.titlePTag {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 15px;
+}
+
+.productTitlePTag {
+    color: rgb(90, 90, 3);
+    font-weight: bold;
+}
+
+.ul {
+    list-style-type: square;
+    list-style-position: outside;
+    display: inline-block;
+    text-align: left;
+}
+
+/* list-style-position : Liste işaretinin konumunu belirler. Yani işaret (bullet) metnin içinde mi, dışında mı görünecek?*/
+/* display : Bu özellik, bir HTML elemanının ekranda nasıl davrandığını belirler.
+Her HTML etiketi (ör. <div>, <span>, <p>, <li>) bir “display türü”ne sahiptir.inline-block yaparak, listeyi yatay olarak hizalayabiliriz. */
+
+.music_text {
+    list-style-position: inside;
+    /* işaret metnin içinde kalsın */
+    text-align: center;
+    /* içerik sola hizalı kalsın */
+}
+
+.music_img {
+    width: 200px;
+    height: 200px;
+}
+
+#bateri {
+    margin-left: 15px;
+}
+
+#davul {
+    margin-right: 18px;
+}
+
+#guitar {
+    margin-left: 87px;
+}
+
+#violin {
+    margin-left: 65px;
+}
+
+#yan_flüt{
+    margin-left:55px
+}
+
+.vizyon-misyon {
+    color: rgb(133, 8, 35);
+    font-style:italic;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#aboutH2{
+    color:purple;
+    text-align: center;
+}
+
+#music-instruments{
+    text-align: center;
+}
